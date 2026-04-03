@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ════════════════════════════════════════════════════════
+       ✏  SEO — Edit title, description and keywords below
+       ════════════════════════════════════════════════════════ -->
+  <title>Dnyandeep Academy | Private Tuition in Sankhali, Goa | Grades 1–12</title>
+  <meta name="description" content="Dnyandeep Academy offers warm, personal one-to-one tuition for Grades 1–12 in Sankhali, Goa. In-person and online sessions in Math, Science and English. Book a free trial today." />
+  <meta name="keywords" content="tuition in Sankhali, private tutor Goa, home tuition Sankhali, online tuition Goa, 1st to 12th grade tutor, math science english tutor Goa" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph (social media preview) -->
+  <meta property="og:title"       content="Private Tuition in Sankhali, Goa" />
+  <meta property="og:description" content="One-to-one tuition for grades 1–12. In-person & online. Contact for a free trial session." />
+  <meta property="og:type"        content="website" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- ── Stylesheet (all CSS lives in css/style.css) ── -->
+  <link rel="stylesheet" href="css/style.css" />
+
+  <!-- Third-party scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+
+  <!-- ════════════════════════════════════════════════════════
+       NAVIGATION
+       ✏  Edit: academy name, nav link labels
+       ════════════════════════════════════════════════════════ -->
+  <nav>
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">Dnyandeep<span> Academy</span></a>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#subjects">Subjects</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-close" id="mobileClose">✕</button>
+    <a href="#home"         onclick="closeMobileMenu()">Home</a>
+    <a href="#about"        onclick="closeMobileMenu()">About</a>
+    <a href="#subjects"     onclick="closeMobileMenu()">Subjects</a>
+    <a href="#testimonials" onclick="closeMobileMenu()">Testimonials</a>
+    <a href="#contact"      onclick="closeMobileMenu()">Contact</a>
+  </div>
+
+
+  <!-- ════════════════════════════════════════════════════════
+       HERO SECTION
+       ✏  Edit: tag line, headline, sub-text, stats numbers
+       🖼  Image: see comment inside .hero-img-wrap below
+       ════════════════════════════════════════════════════════ -->
+  <section id="home">
+    <div class="fade-up">
+
+      <!-- ✏ Small tag above the headline -->
+      <div class="hero-tag">Sankhali, Goa &nbsp;·&nbsp; In-Person &amp; Online</div>
+
+      <!-- ✏ Main headline — wrap one word in <em> for teal colour -->
+      <h1 class="hero-title">
+        A tutor who truly<br/>
+        <em>cares</em> about<br/>
+        your child
+      </h1>
+
+      <!-- ✏ Sub-text paragraph -->
+      <p class="hero-sub">
+        Hi, I'm a B.Sc Physics graduate and local Goa teacher who believes every child
+        can love learning — with the right person by their side.
+      </p>
+
+      <!-- ✏ CTA buttons -->
+      <div class="hero-btns">
+        <a href="#contact"  class="btn-primary">Book a Free Trial ✦</a>
+        <a href="#subjects" class="btn-secondary">View Subjects →</a>
+      </div>
+
+      <!-- ✏ Stats row — change numbers and labels as needed -->
+      <div class="hero-stats">
+        <div class="stat">
+          <div class="stat-num">50+</div>
+          <div class="stat-lbl">Students Taught</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">2</div>
+          <div class="stat-lbl">Schools Taught At</div>
+        </div>
+        <div class="stat">
+          <div class="stat-num">1:1</div>
+          <div class="stat-lbl">Personal Attention</div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- 🖼 Hero image column -->
+    <div class="hero-visual fade-up">
+      <div class="hero-img-wrap">
+        <!--
+          🖼  HOW TO ADD YOUR PHOTO
+          ─────────────────────────
+          1. Copy your photo into the  images/  folder
+          2. Name it  hero.jpg  (JPG or WebP, ideally 800×1000 px)
+          3. DELETE the <div class="hero-img-placeholder"> block below
+          4. PASTE this line instead:
+             <img src="images/hero.jpg"
+                  alt="Teacher with student"
+                  style="width:100%;height:100%;object-fit:cover;"
+                  loading="eager" />
+        -->
+        <div class="hero-img-placeholder">
+          <svg width="64" height="64" fill="none" viewBox="0 0 64 64">
+            <circle cx="32" cy="20" r="14" fill="white" opacity="0.4"/>
+            <ellipse cx="32" cy="54" rx="22" ry="12" fill="white" opacity="0.4"/>
+          </svg>
+          <span>Add your photo here<br/>(images/hero.jpg)</span>
+        </div>
+      </div>
+
+      <!-- Floating badge — bottom-left of image -->
+      <div class="hero-badge">
+        <div class="badge-icon">
+          <i data-lucide="graduation-cap" style="width:28px;height:28px;color:var(--teal);"></i>
+        </div>
+        <div class="badge-text">
+          <strong>Free Trial Session</strong>
+          <span>No commitment needed</span>
+        </div>
+      </div>
+
+      <!-- Floating badge — top-right of image -->
+      <div class="hero-badge2">
+        <span>★★★★★</span>
+        Rated 5 Stars<br/>by Parents
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ════════════════════════════════════════════════════════
+       ABOUT SECTION
+       ✏  Edit: heading, bio paragraph, highlight card titles
+              and descriptions
+       🖼  Image: see comment inside .about-img-wrap below
+       ════════════════════════════════════════════════════════ -->
+  <section id="about">
+    <div class="about-inner">
+
+      <!-- 🖼 Teacher portrait -->
+      <div class="about-img-wrap fade-up">
+        <!--
+          🖼  HOW TO ADD YOUR PORTRAIT
+          ─────────────────────────────
+          1. Copy your photo into the  images/  folder
+          2. Name it  teacher.jpg  (square crop works best, ≥ 600×600 px)
+          3. DELETE the <div class="about-img-placeholder"> below
+          4. PASTE:
+             <img src="images/teacher.jpg"
+                  alt="Your name"
+                  style="width:100%;height:100%;object-fit:cover;" />
+        -->
+        <div class="about-img-placeholder">
+          <svg width="64" height="64" fill="none" viewBox="0 0 64 64">
+            <circle cx="32" cy="22" r="13" fill="white" opacity="0.5"/>
+            <ellipse cx="32" cy="52" rx="20" ry="11" fill="white" opacity="0.5"/>
+          </svg>
+          <span>Add your portrait<br/>(images/teacher.jpg)</span>
+        </div>
+      </div>
+
+      <!-- About text -->
+      <div class="fade-up">
+        <!-- ✏ Small orange label -->
+        <div class="section-label">Meet Your Teacher</div>
+
+        <!-- ✏ Section heading -->
+        <h2 class="section-title">Young, Local &amp; Genuinely Passionate About Teaching</h2>
+
+        <!-- ✏ Bio paragraph -->
+        <p class="section-sub" style="margin-bottom:0;">
+          Hi! I'm a B.Sc Physics graduate from right here in Goa. I've taught in two
+          local schools and now I bring that classroom experience directly to your child —
+          in a calmer, more personal setting where they can truly thrive.
+        </p>
+
+        <!-- ✏ Highlight cards — edit <strong> title and <span> description -->
+        <div class="about-highlights">
+
+          <div class="highlight">
+            <div class="highlight-icon">
+              <i data-lucide="school-2" style="width:20px;height:20px;color:var(--teal);"></i>
+            </div>
+            <div class="highlight-text">
+              <strong>Real Classroom Experience</strong>
+              <span>Taught at two local Goa schools — I know exactly what the curriculum demands and what teachers look for.</span>
+            </div>
+          </div>
+
+          <div class="highlight">
+            <div class="highlight-icon">
+              <i data-lucide="sparkles" style="width:20px;height:20px;color:var(--teal);"></i>
+            </div>
+            <div class="highlight-text">
+              <strong>Learning That Feels Fun</strong>
+              <span>I use activities, real-life examples and interactive methods so children actually look forward to sessions — not dread them.</span>
+            </div>
+          </div>
+
+          <div class="highlight">
+            <div class="highlight-icon">
+              <i data-lucide="heart-handshake" style="width:20px;height:20px;color:var(--teal);"></i>
+            </div>
+            <div class="highlight-text">
+              <strong>Calm, Patient &amp; Always There</strong>
+              <span>No rushing, no judgment. I take the time to understand each child — because every student learns differently.</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ════════════════════════════════════════════════════════
+       SUBJECTS SECTION
+       ✏  Edit: subject name, grades badge, description text
+              for each of the three cards
+       ════════════════════════════════════════════════════════ -->
+  <section id="subjects">
+
+    <div class="subjects-header fade-up">
+      <div class="section-label">What I Teach</div>
+      <h2 class="section-title">Subjects &amp; Classes Offered</h2>
+      <p class="section-sub">
+        Comprehensive coverage of core subjects for all grades, available both
+        in-person in Sankhali and online.
+      </p>
+    </div>
+
+    <div class="subjects-grid">
+
+      <!-- ✏ Subject Card 1 -->
+      <div class="subject-card fade-up">
+        <div class="subject-card-inner">
+          <div class="subject-icon-wrap">
+            <i data-lucide="calculator" style="width:30px;height:30px;color:white;"></i>
+          </div>
+          <div class="subject-name">Mathematics</div>
+          <div class="subject-grades">Grades 1 – 12</div>
+          <p class="subject-desc">
+            From basic arithmetic to advanced calculus — building strong numerical
+            foundations step by step, at every level.
+          </p>
+          <div class="subject-divider"></div>
+          <div class="subject-modes">
+            <span class="mode-pill"><i data-lucide="school" style="width:12px;height:12px;"></i> In-Person</span>
+            <span class="mode-pill"><i data-lucide="video"  style="width:12px;height:12px;"></i> Online</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ✏ Subject Card 2 -->
+      <div class="subject-card fade-up" style="transition-delay:0.1s">
+        <div class="subject-card-inner">
+          <div class="subject-icon-wrap">
+            <i data-lucide="flask-conical" style="width:30px;height:30px;color:white;"></i>
+          </div>
+          <div class="subject-name">Science</div>
+          <div class="subject-grades">Grades 1 – 12</div>
+          <p class="subject-desc">
+            Physics, Chemistry and Biology — complex concepts made clear with
+            real-world examples and targeted exam techniques.
+          </p>
+          <div class="subject-divider"></div>
+          <div class="subject-modes">
+            <span class="mode-pill"><i data-lucide="school" style="width:12px;height:12px;"></i> In-Person</span>
+            <span class="mode-pill"><i data-lucide="video"  style="width:12px;height:12px;"></i> Online</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ✏ Subject Card 3 -->
+      <div class="subject-card fade-up" style="transition-delay:0.2s">
+        <div class="subject-card-inner">
+          <div class="subject-icon-wrap">
+            <i data-lucide="book-open-text" style="width:30px;height:30px;color:white;"></i>
+          </div>
+          <div class="subject-name">English</div>
+          <div class="subject-grades">Grades 1 – 12</div>
+          <p class="subject-desc">
+            Grammar, comprehension, writing and literature — building confident,
+            articulate communicators who excel in exams.
+          </p>
+          <div class="subject-divider"></div>
+          <div class="subject-modes">
+            <span class="mode-pill"><i data-lucide="school" style="width:12px;height:12px;"></i> In-Person</span>
+            <span class="mode-pill"><i data-lucide="video"  style="width:12px;height:12px;"></i> Online</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ✏ Note below the subject cards -->
+    <p class="subject-note fade-up">
+      ✦ Customised guidance available for board exams, school tests &amp; competitive entrance prep
+    </p>
+
+  </section>
+
+
+  <!-- ════════════════════════════════════════════════════════
+       TEACHING APPROACH / WHY CHOOSE ME
+       ✏  Edit: tagline quote, each card heading + paragraph
+       ════════════════════════════════════════════════════════ -->
+  <section id="approach">
+    <div class="approach-inner">
+
+      <div class="approach-header fade-up">
+        <div class="section-label" style="color:var(--orange-lt);">My Teaching Philosophy</div>
+        <h2 class="section-title">What Makes This Different?</h2>
+        <p class="section-sub" style="color:rgba(255,255,255,0.6);margin:0 auto 24px;">
+          Here's what makes Dnyandeep Academy a little different.
+        </p>
+        <!-- ✏ Italic tagline -->
+        <p class="approach-tagline">"I want your child to love learning — not just pass exams."</p>
+      </div>
+
+      <div class="approach-grid">
+
+        <!-- ✏ Card 1 -->
+        <div class="approach-card fade-up">
+          <div class="approach-card-icon">
+            <i data-lucide="smile" style="width:28px;height:28px;color:var(--orange-lt);"></i>
+          </div>
+          <h3>Kids Actually Enjoy It</h3>
+          <p>Classes include activities, games and real-life examples. Learning here
+             doesn't feel like a chore — children genuinely look forward to coming.</p>
+        </div>
+
+        <!-- ✏ Card 2 -->
+        <div class="approach-card fade-up" style="transition-delay:0.1s">
+          <div class="approach-card-icon">
+            <i data-lucide="clipboard-check" style="width:28px;height:28px;color:var(--orange-lt);"></i>
+          </div>
+          <h3>Exam-Ready, Always</h3>
+          <p>I know the school curriculum inside out. Practice papers, revision drills
+             and time-management tips — your child will walk into exams feeling confident.</p>
+        </div>
+
+        <!-- ✏ Card 3 -->
+        <div class="approach-card fade-up" style="transition-delay:0.2s">
+          <div class="approach-card-icon">
+            <i data-lucide="clock-4" style="width:28px;height:28px;color:var(--orange-lt);"></i>
+          </div>
+          <h3>Punctual &amp; Dependable</h3>
+          <p>Every session starts on time, every time. I'm fully committed — parents
+             never have to worry about last-minute cancellations or half-hearted teaching.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ════════════════════════════════════════════════════════
+       TESTIMONIALS
+       ✏  Edit: quote text, parent name, role/location,
+              avatar initials and background colour
+       ════════════════════════════════════════════════════════ -->
+  <section id="testimonials">
+
+    <div class="testimonials-header fade-up">
+      <div class="section-label">Parent Reviews</div>
+      <h2 class="section-title">What Parents Say</h2>
+      <p class="section-sub">Real stories from families in Sankhali and across Goa.</p>
+    </div>
+
+    <div class="testi-grid">
+
+      <!-- ✏ Testimonial 1 -->
+      <div class="testi-card fade-up">
+        <div class="testi-quote">"</div>
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">
+          My son was really struggling with Maths and dreading every test.
+          After just a few sessions he started coming home excited to show me what
+          he'd worked on. I couldn't believe it!
+        </p>
+        <div class="testi-author">
+          <div class="testi-avatar">PR</div>              <!-- ✏ Initials -->
+          <div>
+            <div class="testi-name">Priya Raikar</div>                          <!-- ✏ Name -->
+            <div class="testi-role">Parent of Grade 7 student · Sankhali</div>  <!-- ✏ Role -->
+          </div>
+        </div>
+      </div>
+
+      <!-- ✏ Testimonial 2 -->
+      <div class="testi-card fade-up" style="transition-delay:0.1s">
+        <div class="testi-quote">"</div>
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">
+          What I love most is how patient she is. My daughter is a bit shy and takes
+          time to open up, but she felt comfortable from day one. The online sessions
+          work really well for us too.
+        </p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="background:var(--orange);">SM</div>
+          <div>
+            <div class="testi-name">Suresh Mascarenhas</div>
+            <div class="testi-role">Parent of Grade 5 student · Mapusa</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ✏ Testimonial 3 -->
+      <div class="testi-card fade-up" style="transition-delay:0.2s">
+        <div class="testi-quote">"</div>
+        <div class="testi-stars">★★★★★</div>
+        <p class="testi-text">
+          She is always on time and very dedicated. My son actually says
+          "I like going to tuition" — as a parent that tells me everything.
+          Highly recommend to anyone in Sankhali.
+        </p>
+        <div class="testi-author">
+          <div class="testi-avatar" style="background:#6b9ead;">AN</div>
+          <div>
+            <div class="testi-name">Anjali Naik</div>
+            <div class="testi-role">Parent of Grade 9 student · Valpoi</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ════════════════════════════════════════════════════════
+       CONTACT SECTION
+       ✏  Edit: email address, WhatsApp number, location text
+       🗺  Map: replace the iframe src with your Google Maps
+           embed URL (see comment below)
+       ════════════════════════════════════════════════════════ -->
+  <section id="contact">
+    <div class="contact-inner">
+
+      <!-- Left column: details + map -->
+      <div class="fade-up">
+        <div class="section-label">Get in Touch</div>
+        <h2 class="section-title">Start Your Child's Journey Today</h2>
+        <p class="section-sub" style="margin-bottom:32px;">
+          Reach out to book a free trial session or ask any questions.
+          I typically respond within 24 hours.
+        </p>
+
+        <!-- ✏ Location -->
+        <div class="contact-detail">
+          <div class="contact-detail-icon">
+            <i data-lucide="map-pin" style="width:18px;height:18px;color:var(--teal);"></i>
+          </div>
+          <div class="contact-detail-text">
+            <strong>Location</strong>
+            <span>Sankhali, North Goa, Goa, India</span>
+          </div>
+        </div>
+
+        <!-- ✏ Email — replace with your real email -->
+        <div class="contact-detail">
+          <div class="contact-detail-icon">
+            <i data-lucide="mail" style="width:18px;height:18px;color:var(--teal);"></i>
+          </div>
+          <div class="contact-detail-text">
+            <strong>Email</strong>
+            <span>your@email.com</span>
+          </div>
+        </div>
+
+        <!-- ✏ WhatsApp — replace with your real number -->
+        <div class="contact-detail">
+          <div class="contact-detail-icon">
+            <i data-lucide="message-circle" style="width:18px;height:18px;color:var(--teal);"></i>
+          </div>
+          <div class="contact-detail-text">
+            <strong>WhatsApp</strong>
+            <span>+91 XXXXX XXXXX</span>
+          </div>
+        </div>
+
+        <!--
+          🗺  HOW TO GET YOUR GOOGLE MAPS EMBED URL
+          ──────────────────────────────────────────
+          1. Go to maps.google.com and search your exact address
+          2. Click  Share  →  Embed a map
+          3. Copy the URL inside  src="..."
+          4. Paste it below, replacing the current src value
+        -->
+        <div class="map-wrap">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d30499.80765482664!2d74.00000!3d15.59000!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bbfa12a1a3d5889%3A0x4c4745b7e1ac28c!2sSankhali%2C%20Goa!5e0!3m2!1sen!2sin!4v1700000000000"
+            width="100%" height="220" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade" title="Sankhali, Goa Map">
+          </iframe>
+        </div>
+      </div>
+
+      <!-- Right column: contact form -->
+      <div class="fade-up">
+        <div class="contact-form">
+          <h3>Send a Message</h3>
+          <p class="form-sub">Fill in the form below and I'll get back to you shortly.</p>
+          <form id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name *</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required />
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone / WhatsApp *</label>
+                <input type="tel" id="phone" name="phone" placeholder="+91 XXXXX XXXXX" required />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required />
+            </div>
+            <!-- ✏ Add or remove <option> lines to change the grade list -->
+            <div class="form-group">
+              <label for="grade">Class / Grade Interested In *</label>
+              <select id="grade" name="grade" required>
+                <option value="">Select a grade…</option>
+                <option>Grade 1 – 3 (Primary)</option>
+                <option>Grade 4 – 5 (Upper Primary)</option>
+                <option>Grade 6 – 8 (Middle School)</option>
+                <option>Grade 9 – 10 (Secondary)</option>
+                <option>Grade 11 – 12 (Senior Secondary)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message"
+                placeholder="Tell me about your child's needs or any questions you have…"></textarea>
+            </div>
+            <button type="submit" class="btn-primary form-submit">Send Message ✉</button>
+          </form>
+          <div class="form-msg" id="formMsg"></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ════════════════════════════════════════════════════════
+       FOOTER
+       ✏  Edit: tagline text, social media href links,
+              copyright year
+       ════════════════════════════════════════════════════════ -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">Dnyandeep<span> Academy</span></div>
+      <!-- ✏ Footer tagline -->
+      <p class="footer-tagline">Where every child is seen, heard &amp; helped to grow · Sankhali, Goa</p>
+
+      <!-- ✏ Replace each href with your actual social media URL -->
+      <div class="social-links">
+        <a class="social-link" href="https://wa.me/91XXXXXXXXXX"
+           target="_blank" rel="noopener" aria-label="WhatsApp">
+          <i data-lucide="phone-call" style="width:18px;height:18px;"></i>
+        </a>
+        <a class="social-link" href="https://instagram.com/yourprofile"
+           target="_blank" rel="noopener" aria-label="Instagram">
+          <i data-lucide="instagram" style="width:18px;height:18px;"></i>
+        </a>
+        <a class="social-link" href="https://facebook.com/yourprofile"
+           target="_blank" rel="noopener" aria-label="Facebook">
+          <i data-lucide="facebook" style="width:18px;height:18px;"></i>
+        </a>
+      </div>
+
+      <div class="footer-divider"></div>
+      <!-- ✏ Copyright year -->
+      <p class="footer-copy">© 2025 Dnyandeep Academy, Sankhali, Goa. · Private Tuition for Grades 1–12</p>
+    </div>
+  </footer>
+
+
+  <!-- ── All JavaScript lives in js/main.js ── -->
+  <script src="js/main.js"></script>
+
+</body>
+</html>
+
